@@ -1,0 +1,6 @@
+VM,Cluster,PowerState,CPU,MemoryGiB,OldestSnapshotUtc,Tools
+app-01,lab-a,PoweredOn,4,12,2026-03-19T10:00:00Z,guestToolsRunning
+db-01,lab-a,PoweredOn,8,32,,guestToolsNotRunning
+worker-01,lab-b,PoweredOn,2,4,2026-03-22T09:00:00Z,guestToolsRunning
+archive-01,lab-b,PoweredOff,2,8,,guestToolsNotRunning
+web-01,lab-b,PoweredOn,2,8,2026-03-24T11:00:00Z,guestToolsRunning
